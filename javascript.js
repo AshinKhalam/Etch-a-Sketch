@@ -30,9 +30,24 @@ main.appendChild(resizeButton)
 const container = document.createElement("div");
 container.classList.add("container");
 container.style.border = "2px solid"
-container.textContent = "Container"
 
 main.appendChild(container)
 
 // filling container
 
+function fillContainer(size){
+    container.innerHTML = "";
+    let containerSize =  container.clientWidth/size 
+    for (let i = 0; i < size * size; i++){
+        let square = document.createElement("div");
+        square.classList.add("square");        
+        square.style.width = `${containerSize}px`
+        square.style.height = `${containerSize}px`
+        container.appendChild(square);
+
+    }
+}
+
+
+
+fillContainer(10)
