@@ -1,4 +1,4 @@
-// static divs
+//STATIC DIVS
 const header = document.createElement("div")
 header.style.border = "2px solid"
 
@@ -21,7 +21,7 @@ document.body.appendChild(main);
 document.body.appendChild(footer);
 
 
-//inside main div
+//INSIDE MAIN DIV
 
 const resizeButton = document.createElement("button")
 resizeButton.textContent = "Resize grid"
@@ -33,11 +33,12 @@ container.style.border = "2px solid"
 
 main.appendChild(container)
 
-// filling container
+//FUNCTION TO FILL THE CONTAINER
 
 function fillContainer(size){
     container.innerHTML = "";
-    let containerSize =  container.clientWidth/size 
+    let containerSize =  (container.clientWidth)/size;
+
     for (let i = 0; i < size * size; i++){
         let square = document.createElement("div");
         square.classList.add("square");        
@@ -48,6 +49,22 @@ function fillContainer(size){
     }
 }
 
+fillContainer(16)
 
+//PROMPT TO CHANGE SIZE OF GRID
 
-fillContainer(10)
+resizeButton.addEventListener('click', (event) => {
+    let size = prompt("Input desired size (no. of squares per side)")
+    size = Number(size)
+    
+    if (isNaN(size) || size < 1 || size > 100){
+        alert("Please enter a valid number between 1 and 100")
+    }
+    else{
+        fillContainer(size)
+    }
+    
+})
+
+//COLOR CHANGE ON HOVER
+
