@@ -41,12 +41,16 @@ function fillContainer(size){
 
     for (let i = 0; i < size * size; i++){
         let square = document.createElement("div");
-        square.classList.add("square");        
+        square.classList.add("square");
+        square.style.opacity = "0.1";        
         square.style.width = `${containerSize}px`
         square.style.height = `${containerSize}px`
         container.appendChild(square);
         square.addEventListener('mouseenter', (event) => {
             square.style.backgroundColor = 'blue';
+            
+            
+            square.style.opacity = `${Number(square.style.opacity) + 0.1}`
         })
 
     }
