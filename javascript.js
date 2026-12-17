@@ -1,6 +1,5 @@
 //STATIC DIVS
 const header = document.createElement("div")
-header.style.border = "2px solid"
 
 const headerText = document.createElement("h1");
 headerText.textContent = "Etch-a-Sketch";
@@ -8,12 +7,10 @@ header.appendChild(headerText)
 header.classList.add("header")
 
 const main = document.createElement("div")
-main.style.border = "2px solid"
 main.classList.add("main");
 
 const footer = document.createElement("div")
 footer.textContent = "Footer"
-footer.style.border = "2px solid"
 footer.classList.add("footer");
 
 document.body.appendChild(header);
@@ -33,6 +30,8 @@ container.style.border = "2px solid"
 
 main.appendChild(container)
 
+fillContainer(16)
+
 //FUNCTION TO FILL THE CONTAINER
 
 function fillContainer(size){
@@ -47,18 +46,11 @@ function fillContainer(size){
         square.style.height = `${containerSize}px`
         container.appendChild(square);
         square.addEventListener('mouseenter', (event) => {
-            square.style.backgroundColor = 'blue';
-            
-            
+            square.style.backgroundColor = getRandColor();
             square.style.opacity = `${Number(square.style.opacity) + 0.1}`
         })
-
     }
-    
-    
 }
-
-fillContainer(16)
 
 //PROMPT TO CHANGE SIZE OF GRID
 
@@ -76,4 +68,9 @@ resizeButton.addEventListener('click', (event) => {
 })
 
 //COLOR CHANGE ON HOVER
-
+function getRandColor(){
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r},${g},${b})`
+}
