@@ -45,8 +45,13 @@ function fillContainer(size){
         square.style.width = `${containerSize}px`
         square.style.height = `${containerSize}px`
         container.appendChild(square);
+        square.addEventListener('mouseenter', (event) => {
+            square.style.backgroundColor = 'blue';
+        })
 
     }
+    
+    
 }
 
 fillContainer(16)
