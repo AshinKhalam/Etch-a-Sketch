@@ -1,32 +1,18 @@
 body{
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    
     flex: auto;
     min-height:100vh;
     background-color: #EAF2E3;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.header{
-    display:flex;
-    justify-content: center;
-}
 
-.footer{
-    display: flex;
-    justify-content: center;
-    background-color: #CEE0D9;
-    margin-top: 10px;
-    margin-bottom: 30px;
-    
-}
 .main{
-    
     margin-top: 5px;
     margin-bottom: 5px;
-    text-align: center;
-    
+    text-align: center; 
 }
 
 button{
@@ -39,9 +25,7 @@ button{
 }
 
 .container{
-    
-    margin: 20px auto;
-    
+    margin: 20px auto; 
     aspect-ratio: 1/1;
     width: 640px;
 
@@ -49,16 +33,11 @@ button{
     flex-wrap: wrap;
     align-content: flex-start;
     background-color: white;
-
-
 }
 
 .square{
     aspect-ratio: 1 / 1;
     border: 0.5px solid rgba(134, 133, 133, 0.2);
     box-sizing: border-box;
-    
     flex: 0 0 auto;
-     
-    
 }

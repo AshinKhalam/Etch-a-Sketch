@@ -1,24 +1,10 @@
-//STATIC DIVS
-const header = document.createElement("div")
+const main = document.createElement("div")
+main.classList.add("main");
+document.body.appendChild(main);
 
 const headerText = document.createElement("h1");
 headerText.textContent = "Etch-a-Sketch";
-header.appendChild(headerText)
-header.classList.add("header")
-
-const main = document.createElement("div")
-main.classList.add("main");
-
-const footer = document.createElement("div")
-footer.textContent = "Footer"
-footer.classList.add("footer");
-
-document.body.appendChild(header);
-document.body.appendChild(main);
-document.body.appendChild(footer);
-
-
-//INSIDE MAIN DIV
+main.appendChild(headerText)
 
 const resizeButton = document.createElement("button")
 resizeButton.textContent = "Resize grid"
